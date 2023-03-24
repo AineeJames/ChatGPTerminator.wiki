@@ -8,7 +8,7 @@ In order to work with commands, you must understand the simple command structure
 Every command has two parts, the `command initiator` and the `command`:
 
 - `command structure` : \<command initiator>\<command>   (ex. !help)
-- `command initiator` : defined in the config file
+- `command initiator` : defined in the config file (! by default)
 - `command` : all commands can be seen by typing <command initiator>help
 
 ## Possible commands:
