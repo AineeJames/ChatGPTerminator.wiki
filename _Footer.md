@@ -1,1 +1,1 @@
-Commands Wiki
+GPTerminator Wiki
