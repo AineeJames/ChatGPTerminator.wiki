@@ -14,37 +14,40 @@ Every command has two parts, the `command initiator` and the `command`:
 ## Possible commands:
 
 ```
-Command : description
-!quit : quits the program
-!help : prints a list of acceptable commands
-!regen : generates a new response from the last message
-!save : saves the chat history
-!ccpy : copies code blocks from the last response
+Command (shorthand): description
+!quit (q): quits the program
+!help (h): prints a list of acceptable commands
 !pconf : prints out the users current config file
-!load : loads a previously saved chatlog
 !setconf : switches to a new config
-!cpyall : copies all raw text from the previous response
+!regen (r): generates a new response from the last message
+!load (l): loads a previously saved chatlog
+!save (s): saves the chat history
+!ifile : allows the user to analyze files with a prompt
+!cpyall (ca): copies all raw text from the previous response
+!ccpy (cc): copies code blocks from the last response
 !dalle : generates images and provides a link for download
 ```
 
 ## Command Descriptions:
 
--`quit` : Simply quits the program
+- `quit` : Simply quits the program
 
--`help` : Prints a list of possible commands
+- `help` : Prints a list of possible commands
 
--`regen` : Regenerates the last response
+- `regen` : Regenerates the last response
 
--`save` : Saves a chat log so the saves path set in the config to be later loaded
+- `save` : Saves a chat log so the saves path set in the config to be later loaded
 
--`ccpy` : Allows the user to copy code from a given code block in a responses markdown
+- `ifile` : Provide a file as input and a prompt to go alongside it (capable of relative and absolute paths)
 
--`pconf` : Prints out the current configuration 
+- `ccpy` : Allows the user to copy code from a given code block in a responses markdown
 
--`load` : Loads a chat log that has been previously saved
+- `pconf` : Prints out the current configuration 
 
--`setconf` : Select which config to use
+- `load` : Loads a chat log that has been previously saved
 
--`cpyall` : Copies the raw text from the previous response
+- `setconf` : Select which config to use
 
--`dalle` : Uses dalle to generate an image, shows a preview and provides a link to download
+- `cpyall` : Copies the raw text from the previous response
+
+- `dalle` : Uses dalle to generate an image, shows a preview and provides a link to download
